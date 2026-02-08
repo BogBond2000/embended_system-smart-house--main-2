@@ -1,0 +1,11 @@
+# Конфигурация умного дома
+# IP адрес сервера (Raspberry Pi)
+SERVER_IP=192.168.1.100
+SERVER_PORT=8080
+
+# Интервал опроса датчиков (в миллисекундах)
+SENSOR_INTERVAL=300000
+
+# Правила автоматизации
+TEMP_THRESHOLD=25.0
+LIGHT_THRESHOLD=100
